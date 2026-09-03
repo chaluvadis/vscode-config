@@ -1,5 +1,7 @@
 {
+    // ============================================================
     // Editor
+    // ============================================================
     "editor.allowVariableFonts": true,
     "editor.bracketPairColorization.enabled": true,
     "editor.bracketPairColorization.independentColorPoolPerBracketType": true,
@@ -9,15 +11,15 @@
     "editor.defaultColorDecorators": "always",
     "editor.experimental.asyncTokenization": true,
     "editor.experimental.preferTreeSitter.typescript": true,
-    "editor.fontFamily": "D2Coding ligature",
+    "editor.fontFamily": "D2KodingLigature Nerd Font Mono",
     "editor.fontLigatures": true,
-    "editor.fontSize": 16,
+    "editor.fontSize": 18,
     "editor.fontVariations": true,
     "editor.formatOnSave": true,
-    "editor.letterSpacing": 1.5,
-    "editor.lineHeight": 28,
-    "editor.matchBrackets": "always",
     "editor.guides.bracketPairs": "active",
+    "editor.letterSpacing": 1.5,
+    "editor.lineHeight": 30,
+    "editor.matchBrackets": "always",
     "editor.minimap.enabled": false,
     "editor.mouseWheelZoom": true,
     "editor.occurrencesHighlight": "multiFile",
@@ -25,44 +27,88 @@
     "editor.stickyScroll.enabled": false,
     "editor.stickyScroll.scrollWithEditor": false,
     "editor.tabCompletion": "on",
+    // ============================================================
     // Workbench
+    // ============================================================
+    "workbench.activityBar.compact": true,
+    "workbench.activityBar.iconClickBehavior": "toggle",
     "workbench.activityBar.location": "top",
+    "workbench.editor.centeredLayoutFixedWidth": true,
     "workbench.editor.enablePreviewFromCodeNavigation": true,
     "workbench.editor.enablePreviewFromQuickOpen": true,
     "workbench.editor.highlightModifiedTabs": true,
     "workbench.editor.labelFormat": "short",
+    "workbench.editor.markdownDefaultEditorInAgentsWindow": true,
+    "workbench.editor.showIcons": true,
     "workbench.editor.showTabs": "multiple",
     "workbench.editorAssociations": {
         "*.tgz": "default"
     },
     "workbench.iconTheme": "vscode-icons",
     "workbench.productIconTheme": "icons-carbon",
+    "workbench.notifications.position": "bottom-right",
+    "workbench.preferredLightColorTheme": "Relaxed Theme - Dark Focus (Semantic)",
+    "workbench.secondarySideBar.forceMaximized": true,
+    "workbench.settings.alwaysShowAdvancedSettings": true,
     "workbench.settings.editor": "json",
     "workbench.sideBar.location": "right",
     "workbench.tree.enableStickyScroll": false,
     "workbench.tree.indent": 16,
-    "workbench.activityBar.iconClickBehavior": "toggle",
-    "workbench.settings.alwaysShowAdvancedSettings": true,
+    "workbench.experimental.modernUI": true,
+    // ============================================================
+    // Window
+    // ============================================================
+    "window.density.editorTabHeight": "compact",
+    "window.density.layout": "compact",
+    "window.commandCenter": false,
+    "window.closeWhenEmpty": true,
+    // ============================================================
     // Terminal
+    // ============================================================
+    "terminal.explorerKind": "both",
+    "terminal.integrated.commandsToSkipShell": [
+        "kilo-code.new.agentManagerOpen",
+        "kilo-code.new.agentManager.showTerminal",
+        "kilo-code.new.agentManager.previousTerminal",
+        "kilo-code.new.agentManager.nextTerminal",
+        "kilo-code.new.agentManager.runScript"
+    ],
     "terminal.integrated.cursorBlinking": true,
     "terminal.integrated.cursorStyle": "line",
     "terminal.integrated.defaultLocation": "editor",
     "terminal.integrated.defaultProfile.windows": "Git Bash",
     "terminal.integrated.developer.devMode": true,
+    "terminal.integrated.enableImages": true,
+    "terminal.integrated.enableKittyKeyboardProtocol": true,
     "terminal.integrated.enableMultiLinePasteWarning": "never",
-    "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font Mono",
-    "terminal.explorerKind": "both",
-    "terminal.integrated.fontSize": 15,
-    "terminal.integrated.stickyScroll.enabled": false,
-    "terminal.integrated.suggest.enabled": true,
-    "terminal.integrated.suggest.selectionMode": "always",
-    "terminal.integrated.tabs.enabled": true,
-    "terminal.integrated.tabs.focusMode": "singleClick",
+    "terminal.integrated.fontFamily": "D2KodingLigature Nerd Font Mono",
+    "terminal.integrated.fontSize": 16,
+    "terminal.integrated.fontWeight": "200",
+    "terminal.integrated.gpuAcceleration": "auto",
     "terminal.integrated.ignoreBracketedPasteMode": true,
     "terminal.integrated.minimumContrastRatio": 1.5,
+    "terminal.integrated.resizeDimensionsOverlay.enabled": true,
+    "terminal.integrated.shellIntegration.enabled": false,
     "terminal.integrated.splitCwd": "workspaceRoot",
-    "terminal.integrated.enableKittyKeyboardProtocol": true,
+    "terminal.integrated.stickyScroll.enabled": false,
+    "terminal.integrated.suggest.enabled": true,
+    "terminal.integrated.suggest.providers": {
+        "lsp": true
+    },
+    "terminal.integrated.suggest.quickSuggestions": {
+        "commands": "on",
+        "arguments": "on",
+        "unknown": "off"
+    },
+    "terminal.integrated.suggest.selectionMode": "always",
+    "terminal.integrated.suggest.suggestOnTriggerCharacters": true,
+    "terminal.integrated.tabs.enabled": true,
+    "terminal.integrated.tabs.focusMode": "singleClick",
+    "terminal.integrated.tabs.hideCondition": "singleTerminal",
+    "terminal.integrated.windowsUseConptyDll": true,
+    // ============================================================
     // Explorer
+    // ============================================================
     "explorer.autoReveal": true,
     "explorer.compactFolders": false,
     "explorer.confirmDelete": false,
@@ -89,7 +135,12 @@
         "*.s3db": "${capture}.${extname}-*"
     },
     "explorer.openEditors.sortOrder": "editorOrder",
+    // ============================================================
     // Files
+    // ============================================================
+    "files.associations": {
+        "tpl.plugins": "json"
+    },
     "files.autoSave": "afterDelay",
     "files.exclude": {
         "**/.git": true,
@@ -98,7 +149,9 @@
         "**/.DS_Store": true,
         "**/Thumbs.db": true
     },
+    // ============================================================
     // Search
+    // ============================================================
     "search.exclude": {
         "**/node_modules": true,
         "**/.vscode": true,
@@ -110,82 +163,77 @@
         "**/.v18": true
     },
     "search.searchView.semanticSearchBehavior": "auto",
+    // ============================================================
     // Git
+    // ============================================================
+    "git.addAICoAuthor": "off",
     "git.autofetch": true,
+    "git.autofetchPeriod": 180,
     "git.autorefresh": true,
+    "git.decorations.enabled": true,
     "git.detectWorktrees": true,
     "git.enableSmartCommit": true,
     "git.mergeEditor": true,
-    "git.autofetchPeriod": 180,
     "git.openRepositoryInParentFolders": "always",
     "git.useEditorAsCommitInput": true,
+    "git.blame.editorDecoration.enabled": false,
+    "git.blame.editorDecoration.template": "${subject}:${authorName}",
+    // ============================================================
     // SCM
+    // ============================================================
     "scm.compactFolders": false,
+    "scm.diffDecorations": "all",
     "scm.graph.badges": "all",
     "scm.graph.pageOnScroll": true,
     "scm.graph.showIncomingChanges": true,
     "scm.graph.showOutgoingChanges": true,
     "scm.repositories.explorer": true,
     "scm.repositories.selectionMode": "single",
+    // ============================================================
     // Diff Editor
+    // ============================================================
     "diffEditor.experimental.showMoves": true,
     "diffEditor.hideUnchangedRegions.enabled": true,
     "diffEditor.ignoreTrimWhitespace": false,
+    // ============================================================
     // Breadcrumbs
+    // ============================================================
     "breadcrumbs.enabled": false,
-    // Window
-    "window.border": "default",
-    "chat.extensionTools.enabled": true,
-    "chat.math.enabled": true,
-    "chat.disableAIFeatures": true,
-    // Telemetry
-    "telemetry.feedback.enabled": false,
-    "telemetry.editStats.enabled": false,
-    "telemetry.editStats.details.enabled": false,
-    // TypeScript
-    "js/ts.format.enabled": true,
-    "js/ts.updateImportsOnFileMove.enabled": "always",
-    "js/ts.updateImportsOnPaste.enabled": true,
+    "breadcrumbs.showEditorType": true,
+    // ============================================================
+    // TypeScript / JavaScript
+    // ============================================================
     "js/ts.autoClosingTags.enabled": true,
+    "js/ts.format.enabled": true,
     "js/ts.format.semicolons": "insert",
     "js/ts.implementationsCodeLens.enabled": true,
     "js/ts.referencesCodeLens.enabled": true,
     "js/ts.tsserver.experimental.enableProjectDiagnostics": true,
-    // Language Specific
-    "[javascript]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode",
-        "editor.codeLens": true
-    },
-    "[json]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode",
-        "editor.codeLens": true
-    },
-    "[jsonc]": {
-        "editor.defaultFormatter": "vscode.json-language-features",
-        "editor.codeLens": true
-    },
-    "[typescript]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode",
-        "editor.codeLens": true,
-        "editor.formatOnSave": true
-    },
-    "[typescriptreact]": {
-        "editor.defaultFormatter": "esbenp.prettier-vscode",
-        "editor.codeLens": true
-    },
-    "[csharp]": {
-        "editor.defaultFormatter": "ms-dotnettools.csharp",
-        "editor.codeLens": true,
-        "editor.formatOnSave": true
-    },
-    "[Log]": {
-        "editor.fontFamily": "D2Coding ligature"
-    },
-    // Omnisharp
+    "js/ts.updateImportsOnFileMove.enabled": "always",
+    "js/ts.updateImportsOnPaste.enabled": true,
+    // ============================================================
+    // OmniSharp / C#
+    // ============================================================
     "omnisharp.enableAsyncCompletion": true,
-    "files.associations": {
-        "tpl.plugins": "json"
+    // ============================================================
+    // Chat / AI
+    // ============================================================
+    "accessibility.openChatEditedFiles": true,
+    "chat.agent.enabled": true,
+    "chat.agent.codeBlockProgress": true,
+    "chat.agent.thinking.generateTitles": true,
+    "chat.agent.thinking.terminalTools": true,
+    "chat.agent.thinkingStyle": "collapsedPreview",
+    "chat.agentHost.claudeAgent.enabled": true,
+    "chat.agentSessionProjection.enabled": true,
+    "chat.assistedPermissions.enabled": true,
+    "chat.disableAIFeatures": true,
+    "chat.extensionTools.enabled": true,
+    "chat.math.enabled": true,
+    "chat.tools.terminal.autoApprove": {
+        "helm": true
     },
+    "chat.tools.terminal.simpleCollapsible": true,
     "chat.tools.urls.autoApprove": {
         "https://raw.githubusercontent.com": {
             "approveRequest": false,
@@ -193,40 +241,24 @@
         }
     },
     "chat.useAgentSkills": true,
-    "chat.tools.terminal.autoApprove": {
-        "helm": true
-    },
-    "helm-intellisense.customValueFileNames": [
-        "values-dev.yaml",
-        "values.yaml"
-    ],
-    "helm-intellisense.excludeFromLinting": [
-        "**/.git",
-        "**/.svn",
-        "**/.hg",
-        "**/.DS_Store",
-        "*.ts",
-        "*.js",
-        "*.tsx",
-        "*.css",
-        "*.cs",
-        "*.sln",
-        "*.slnx"
-    ],
-    "helm-intellisense.lintFileOnSave": true,
-    "accessibility.openChatEditedFiles": true,
-    "chat.agentSessionProjection.enabled": true,
-    "chat.agent.thinkingStyle": "collapsedPreview",
-    "chat.agent.codeBlockProgress": true,
-    "chat.agent.enabled": true,
-    "chat.agent.thinking.generateTitles": true,
-    "chat.agent.thinking.terminalTools": true,
-    "terminal.integrated.suggest.quickSuggestions": {
-        "commands": "on",
-        "arguments": "on",
-        "unknown": "off"
-    },
-    "terminal.integrated.suggest.suggestOnTriggerCharacters": true,
+    "workbench.browser.enableChatTools": true,
+    // ============================================================
+    // Chat / Image Features
+    // ============================================================
+    "imageCarousel.chat.enabled": true,
+    "imageCarousel.explorerContextMenu.enabled": true,
+    // ============================================================
+    // Kilo Code
+    // ============================================================
+    "kilo-code.new.attention.enabled": true,
+    "kilo-code.new.autocomplete.enableAutoTrigger": false,
+    "kilo-code.new.autocomplete.enableChatAutocomplete": false,
+    "kilo-code.new.autocomplete.enableSmartInlineTaskKeybinding": false,
+    "kilo-code.new.chat.shiftTabCyclesVariant": true,
+    "kilo-code.new.showTaskTimeline": false,
+    // ============================================================
+    // JSON Schema
+    // ============================================================
     "json.schemaDownload.trustedDomains": {
         "https://schemastore.azurewebsites.net/": true,
         "https://raw.githubusercontent.com/microsoft/vscode/": true,
@@ -237,43 +269,10 @@
         "https://developer.microsoft.com/json-schemas/": true,
         "https://biomejs.dev": true
     },
-    "workbench.notifications.position": "bottom-right",
-    "terminal.integrated.enableImages": true,
-    "terminal.integrated.gpuAcceleration": "auto",
-    "terminal.integrated.windowsUseConptyDll": true,
-    "chat.tools.terminal.simpleCollapsible": true,
-    "workbench.browser.enableChatTools": true,
-    "git.decorations.enabled": true,
-    "scm.diffDecorations": "all",
-    "terminal.integrated.tabs.hideCondition": "singleTerminal",
-    "terminal.integrated.commandsToSkipShell": [
-        "kilo-code.new.agentManagerOpen",
-        "kilo-code.new.agentManager.showTerminal",
-        "kilo-code.new.agentManager.previousTerminal",
-        "kilo-code.new.agentManager.nextTerminal"
-    ],
-    "terminal.integrated.suggest.providers": {
-        "lsp": true
-    },
-    "workbench.preferredLightColorTheme": "Relaxed Theme - Dark Focus (Semantic)",
-    "imageCarousel.chat.enabled": true,
-    "imageCarousel.explorerContextMenu.enabled": true,
-    "kilo-code.new.showTaskTimeline": false,
-    "kilo-code.new.attention.enabled": true,
-    "kilo-code.new.chat.shiftTabCyclesVariant": true,
-    "chat.agentHost.claudeAgent.enabled": true,
-    "git.addAICoAuthor": "off",
-    "terminal.integrated.shellIntegration.enabled": false,
-    "workbench.experimental.modernUI": true,
-    "kilo-code.new.autocomplete.enableAutoTrigger": false,
-    "kilo-code.new.autocomplete.enableChatAutocomplete": false,
-    "kilo-code.new.autocomplete.enableSmartInlineTaskKeybinding": false,
-    "chat.assistedPermissions.enabled": true,
-    "workbench.editor.markdownDefaultEditorInAgentsWindow": true,
-    "terminal.integrated.resizeDimensionsOverlay.enabled": true,
-    "breadcrumbs.showEditorType": true,
-    "git.blame.editorDecoration.enabled": false,
-    "git.blame.editorDecoration.template": "${subject}:${authorName}",
-    "terminal.integrated.fontWeight": "200",
-    "workbench.editor.showIcons": true
+    // ============================================================
+    // Telemetry
+    // ============================================================
+    "telemetry.editStats.details.enabled": false,
+    "telemetry.editStats.enabled": false,
+    "telemetry.feedback.enabled": false
 }
