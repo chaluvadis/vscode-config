@@ -11,14 +11,17 @@
     "editor.defaultColorDecorators": "always",
     "editor.experimental.asyncTokenization": true,
     "editor.experimental.preferTreeSitter.typescript": true,
-    "editor.fontFamily": "D2KodingLigature Nerd Font Mono",
+    "editor.fontFamily": "D2CodingLigature Nerd Font Mono",
+    "editor.fontWeight": 100,
     "editor.fontLigatures": true,
-    "editor.fontSize": 18,
+    "editor.fontSize": 16,
     "editor.fontVariations": true,
     "editor.formatOnSave": true,
     "editor.guides.bracketPairs": "active",
+    "editor.guides.highlightActiveBracketPair": true,
+    "editor.guides.highlightActiveIndentation": "always",
     "editor.letterSpacing": 1.5,
-    "editor.lineHeight": 30,
+    "editor.lineHeight": 28,
     "editor.matchBrackets": "always",
     "editor.minimap.enabled": false,
     "editor.mouseWheelZoom": true,
@@ -28,12 +31,42 @@
     "editor.stickyScroll.scrollWithEditor": false,
     "editor.tabCompletion": "on",
     // ============================================================
+    // Language-Specific Editor Settings
+    // ============================================================
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.codeLens": true
+    },
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.codeLens": true,
+        "editor.formatOnSave": true
+    },
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.codeLens": true
+    },
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.codeLens": true
+    },
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features",
+        "editor.codeLens": true
+    },
+    "[csharp]": {
+        "editor.defaultFormatter": "ms-dotnettools.csharp",
+        "editor.codeLens": true,
+        "editor.formatOnSave": true
+    },
+    "[Log]": {
+        "editor.fontFamily": "D2Coding ligature"
+    },
+    // ============================================================
     // Workbench
     // ============================================================
-    "workbench.activityBar.compact": true,
-    "workbench.activityBar.iconClickBehavior": "toggle",
     "workbench.activityBar.location": "top",
-    "workbench.editor.centeredLayoutFixedWidth": true,
+    "workbench.activityBar.iconClickBehavior": "toggle",
     "workbench.editor.enablePreviewFromCodeNavigation": true,
     "workbench.editor.enablePreviewFromQuickOpen": true,
     "workbench.editor.highlightModifiedTabs": true,
@@ -48,7 +81,6 @@
     "workbench.productIconTheme": "icons-carbon",
     "workbench.notifications.position": "bottom-right",
     "workbench.preferredLightColorTheme": "Relaxed Theme - Dark Focus (Semantic)",
-    "workbench.secondarySideBar.forceMaximized": true,
     "workbench.settings.alwaysShowAdvancedSettings": true,
     "workbench.settings.editor": "json",
     "workbench.sideBar.location": "right",
@@ -58,10 +90,10 @@
     // ============================================================
     // Window
     // ============================================================
-    "window.density.editorTabHeight": "compact",
+    "window.border": "default",
     "window.density.layout": "compact",
+    "window.density.editorTabHeight": "compact",
     "window.commandCenter": false,
-    "window.closeWhenEmpty": true,
     // ============================================================
     // Terminal
     // ============================================================
@@ -70,8 +102,7 @@
         "kilo-code.new.agentManagerOpen",
         "kilo-code.new.agentManager.showTerminal",
         "kilo-code.new.agentManager.previousTerminal",
-        "kilo-code.new.agentManager.nextTerminal",
-        "kilo-code.new.agentManager.runScript"
+        "kilo-code.new.agentManager.nextTerminal"
     ],
     "terminal.integrated.cursorBlinking": true,
     "terminal.integrated.cursorStyle": "line",
@@ -81,20 +112,18 @@
     "terminal.integrated.enableImages": true,
     "terminal.integrated.enableKittyKeyboardProtocol": true,
     "terminal.integrated.enableMultiLinePasteWarning": "never",
-    "terminal.integrated.fontFamily": "D2KodingLigature Nerd Font Mono",
-    "terminal.integrated.fontSize": 16,
-    "terminal.integrated.fontWeight": "200",
     "terminal.integrated.gpuAcceleration": "auto",
     "terminal.integrated.ignoreBracketedPasteMode": true,
-    "terminal.integrated.minimumContrastRatio": 1.5,
     "terminal.integrated.resizeDimensionsOverlay.enabled": true,
+    "terminal.integrated.fontFamily": "D2CodingLigature Nerd Font Mono",
+    "terminal.integrated.fontSize": 15,
+    "terminal.integrated.fontWeight": "200",
+    "terminal.integrated.lineHeight": 1.2,
+    "terminal.integrated.minimumContrastRatio": 1.5,
     "terminal.integrated.shellIntegration.enabled": false,
     "terminal.integrated.splitCwd": "workspaceRoot",
     "terminal.integrated.stickyScroll.enabled": false,
     "terminal.integrated.suggest.enabled": true,
-    "terminal.integrated.suggest.providers": {
-        "lsp": true
-    },
     "terminal.integrated.suggest.quickSuggestions": {
         "commands": "on",
         "arguments": "on",
@@ -102,6 +131,9 @@
     },
     "terminal.integrated.suggest.selectionMode": "always",
     "terminal.integrated.suggest.suggestOnTriggerCharacters": true,
+    "terminal.integrated.suggest.providers": {
+        "lsp": true
+    },
     "terminal.integrated.tabs.enabled": true,
     "terminal.integrated.tabs.focusMode": "singleClick",
     "terminal.integrated.tabs.hideCondition": "singleTerminal",
@@ -123,7 +155,6 @@
         "package.json": "package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lockb, bun.lock",
         "*.cs": "${capture}.designer.cs,${capture}.g.cs,${capture}.generated.cs,${capture}.run.json,${capture}.settings.json,${capture}.settings.*.json",
         "*.csproj": "${capture}.csproj.user",
-        "*.json": "${capture}.Development.json",
         "*.cshtml": "${capture}.cshtml.cs,${capture}.cshtml.css",
         "*.razor": "${capture}.razor.cs,${capture}.razor.css",
         "*.xaml": "${capture}.xaml.cs",
@@ -138,10 +169,10 @@
     // ============================================================
     // Files
     // ============================================================
+    "files.autoSave": "afterDelay",
     "files.associations": {
         "tpl.plugins": "json"
     },
-    "files.autoSave": "afterDelay",
     "files.exclude": {
         "**/.git": true,
         "**/.svn": true,
@@ -170,14 +201,14 @@
     "git.autofetch": true,
     "git.autofetchPeriod": 180,
     "git.autorefresh": true,
+    "git.blame.editorDecoration.enabled": false,
+    "git.blame.editorDecoration.template": "${subject}:${authorName}",
     "git.decorations.enabled": true,
     "git.detectWorktrees": true,
     "git.enableSmartCommit": true,
     "git.mergeEditor": true,
     "git.openRepositoryInParentFolders": "always",
     "git.useEditorAsCommitInput": true,
-    "git.blame.editorDecoration.enabled": false,
-    "git.blame.editorDecoration.template": "${subject}:${authorName}",
     // ============================================================
     // SCM
     // ============================================================
@@ -204,6 +235,7 @@
     // TypeScript / JavaScript
     // ============================================================
     "js/ts.autoClosingTags.enabled": true,
+    "js/ts.experimental.useTsgo": true,
     "js/ts.format.enabled": true,
     "js/ts.format.semicolons": "insert",
     "js/ts.implementationsCodeLens.enabled": true,
@@ -215,6 +247,27 @@
     // OmniSharp / C#
     // ============================================================
     "omnisharp.enableAsyncCompletion": true,
+    // ============================================================
+    // Helm
+    // ============================================================
+    "helm-intellisense.customValueFileNames": [
+        "values-dev.yaml",
+        "values.yaml"
+    ],
+    "helm-intellisense.excludeFromLinting": [
+        "**/.git",
+        "**/.svn",
+        "**/.hg",
+        "**/.DS_Store",
+        "*.ts",
+        "*.js",
+        "*.tsx",
+        "*.css",
+        "*.cs",
+        "*.sln",
+        "*.slnx"
+    ],
+    "helm-intellisense.lintFileOnSave": true,
     // ============================================================
     // Chat / AI
     // ============================================================
@@ -228,6 +281,7 @@
     "chat.agentSessionProjection.enabled": true,
     "chat.assistedPermissions.enabled": true,
     "chat.disableAIFeatures": true,
+    "chat.experimental.stickyScroll.enabled": true,
     "chat.extensionTools.enabled": true,
     "chat.math.enabled": true,
     "chat.tools.terminal.autoApprove": {
@@ -241,12 +295,6 @@
         }
     },
     "chat.useAgentSkills": true,
-    "workbench.browser.enableChatTools": true,
-    // ============================================================
-    // Chat / Image Features
-    // ============================================================
-    "imageCarousel.chat.enabled": true,
-    "imageCarousel.explorerContextMenu.enabled": true,
     // ============================================================
     // Kilo Code
     // ============================================================
@@ -255,7 +303,7 @@
     "kilo-code.new.autocomplete.enableChatAutocomplete": false,
     "kilo-code.new.autocomplete.enableSmartInlineTaskKeybinding": false,
     "kilo-code.new.chat.shiftTabCyclesVariant": true,
-    "kilo-code.new.showTaskTimeline": false,
+    "kilo-code.new.showTaskTimeline": true,
     // ============================================================
     // JSON Schema
     // ============================================================
@@ -274,5 +322,10 @@
     // ============================================================
     "telemetry.editStats.details.enabled": false,
     "telemetry.editStats.enabled": false,
-    "telemetry.feedback.enabled": false
+    "telemetry.feedback.enabled": false,
+    // ============================================================
+    // Extensions / Miscellaneous
+    // ============================================================
+    "imageCarousel.chat.enabled": true,
+    "imageCarousel.explorerContextMenu.enabled": true
 }
