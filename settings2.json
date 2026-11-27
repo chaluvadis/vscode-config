@@ -30,6 +30,10 @@
     "editor.stickyScroll.enabled": false,
     "editor.stickyScroll.scrollWithEditor": false,
     "editor.tabCompletion": "on",
+    "editor.wordWrapIndicator": true,
+    "editor.selectedTextMatchMode": "caseInsensitive",
+    "editor.multiCursorPaste": "full",
+    "editor.occurrencesHighlightFromAllProviders": true,
     // ============================================================
     // Language-Specific Editor Settings
     // ============================================================
@@ -71,7 +75,7 @@
     "workbench.editor.enablePreviewFromQuickOpen": true,
     "workbench.editor.highlightModifiedTabs": true,
     "workbench.editor.labelFormat": "short",
-    "workbench.editor.markdownDefaultEditorInAgentsWindow": true,
+    "workbench.editor.markdownDefaultEditorInAgentsWindow": "on",
     "workbench.editor.showIcons": true,
     "workbench.editor.showTabs": "multiple",
     "workbench.editorAssociations": {
@@ -86,7 +90,11 @@
     "workbench.sideBar.location": "right",
     "workbench.tree.enableStickyScroll": false,
     "workbench.tree.indent": 16,
+    "workbench.accounts.showAvatar": true,
     "workbench.experimental.modernUI": true,
+    "workbench.experimental.modernUIUppercaseViewHeaders": true,
+    "workbench.editor.centeredLayoutAutoResize": true,
+    "workbench.experimental.modernUIEditorTabStyle": "pill",
     // ============================================================
     // Window
     // ============================================================
@@ -94,6 +102,7 @@
     "window.density.layout": "compact",
     "window.density.editorTabHeight": "compact",
     "window.commandCenter": false,
+    "window.title": "${rootName} ${separator} ${activeEditorMedium}",
     // ============================================================
     // Terminal
     // ============================================================
@@ -112,16 +121,16 @@
     "terminal.integrated.enableImages": true,
     "terminal.integrated.enableKittyKeyboardProtocol": true,
     "terminal.integrated.enableMultiLinePasteWarning": "never",
-    "terminal.integrated.gpuAcceleration": "auto",
     "terminal.integrated.ignoreBracketedPasteMode": true,
     "terminal.integrated.resizeDimensionsOverlay.enabled": true,
     "terminal.integrated.fontFamily": "D2CodingLigature Nerd Font Mono",
-    "terminal.integrated.fontSize": 15,
+    "terminal.integrated.fontSize": 16,
     "terminal.integrated.fontWeight": "200",
     "terminal.integrated.lineHeight": 1.2,
     "terminal.integrated.minimumContrastRatio": 1.5,
     "terminal.integrated.shellIntegration.enabled": false,
     "terminal.integrated.splitCwd": "workspaceRoot",
+    "terminal.integrated.mouseWheelZoom": true,
     "terminal.integrated.stickyScroll.enabled": false,
     "terminal.integrated.suggest.enabled": true,
     "terminal.integrated.suggest.quickSuggestions": {
@@ -138,6 +147,8 @@
     "terminal.integrated.tabs.focusMode": "singleClick",
     "terminal.integrated.tabs.hideCondition": "singleTerminal",
     "terminal.integrated.windowsUseConptyDll": true,
+    "terminal.integrated.shellIntegration.quickFixEnabled": true,
+    "terminal.integrated.gpuAcceleration": "off",
     // ============================================================
     // Explorer
     // ============================================================
@@ -271,16 +282,15 @@
     // ============================================================
     // Chat / AI
     // ============================================================
+    "chat.disableAIFeatures": true,
     "accessibility.openChatEditedFiles": true,
     "chat.agent.enabled": true,
     "chat.agent.codeBlockProgress": true,
     "chat.agent.thinking.generateTitles": true,
-    "chat.agent.thinking.terminalTools": true,
-    "chat.agent.thinkingStyle": "collapsedPreview",
+    "chat.persistentProgress": "drawMonochrome",
+    "chat.persistentProgressVerbosity": "conversation",
     "chat.agentHost.claudeAgent.enabled": true,
     "chat.agentSessionProjection.enabled": true,
-    "chat.assistedPermissions.enabled": true,
-    "chat.disableAIFeatures": true,
     "chat.experimental.stickyScroll.enabled": true,
     "chat.extensionTools.enabled": true,
     "chat.math.enabled": true,
@@ -295,15 +305,11 @@
         }
     },
     "chat.useAgentSkills": true,
-    // ============================================================
-    // Kilo Code
-    // ============================================================
-    "kilo-code.new.attention.enabled": true,
-    "kilo-code.new.autocomplete.enableAutoTrigger": false,
-    "kilo-code.new.autocomplete.enableChatAutocomplete": false,
-    "kilo-code.new.autocomplete.enableSmartInlineTaskKeybinding": false,
-    "kilo-code.new.chat.shiftTabCyclesVariant": true,
-    "kilo-code.new.showTaskTimeline": true,
+    "chat.plugins.enabled": true,
+    "chat.editor.localAgent.enabled": true,
+    "chat.defaultToCopilotHarness": false,
+    "chat.editor.preferCopilotHarness": false,
+    "chat.experimental.richLinks.enabled": true,
     // ============================================================
     // JSON Schema
     // ============================================================
@@ -327,5 +333,21 @@
     // Extensions / Miscellaneous
     // ============================================================
     "imageCarousel.chat.enabled": true,
-    "imageCarousel.explorerContextMenu.enabled": true
+    "imageCarousel.explorerContextMenu.enabled": true,
+    "explorer.confirmPasteNative": false,
+    "markdown.experimental.richLinks.enabled": true,
+    "workbench.browser.showInTitleBar": false,
+    "csharp.experimental.debug.hotReload": true,
+    "dotnet.suppressSdkInstallView": true,
+    "dotnet.build.useMultithreadedMSBuild": true,
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.respectGitIgnore": true,
+    "sessions.chatTimeline.display": "ruler",
+    "sessions.chat.experimental.agentsPickerInAttachContextMenu": true,
+    "sessions.keepAwakeWhileWorking": "always",
+    "chat.agentHost.customTerminalTool.enabled": true,
+    "chat.terminal.agentHost.enabled": true,
+    "diffEditor.diffAlgorithm": "advanced-wasm",
+    "comments.thread.experimental.style": "floating",
+    "workbench.editor.newTabButton": true
 }
